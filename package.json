@@ -1,0 +1,7 @@
+{
+  "name": "provia-topup",
+  "private": true,
+  "type": "module",
+  "scripts": { "topup": "node topup.mjs" },
+  "dependencies": { "@coinbase/cdp-sdk": "^1.0.0" }
+}
